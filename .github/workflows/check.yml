@@ -27,13 +27,13 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha }}
         run: |
           base="${BASE:-$(git rev-parse --quiet --verify HEAD^ || git hash-object -t tree /dev/null)}"
-          git diff --unified=0 "$base" HEAD -- '*.md' | grep '^+[^+]' | cut -c2- > /tmp/added.md || true
-          wc -l /tmp/added.md
+          git diff --unified=0 "$base" HEAD -- '*.md' | grep '^+[^+]' | cut -c2- > added.md || true
+          wc -l added.md
 
       - name: Open the added links
         if: ${{ !cancelled() }}
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          args: --no-progress --config lychee.toml /tmp/added.md
+          args: --no-progress --config lychee.toml added.md
           fail: true
           failIfEmpty: false

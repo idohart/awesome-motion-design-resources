@@ -4,7 +4,7 @@
 
 These are places to find references, study movement, show your work and keep up with the field. The list is short on purpose. A section holds eight entries at most, so once it is full, something has to leave before anything new gets in.
 
-The person who maintains this list also makes [Kisto](https://kisto.app), an animation gallery. Kisto can appear once per section at most, and each time the entry says so. Nobody pays to be listed.
+The person who maintains this list also makes Kisto, an animation gallery. Kisto can appear once per section at most, and each time the entry says so. Nobody pays to be listed.
 
 ## Contents
 
@@ -43,7 +43,7 @@ Motion in apps and on websites.
 What to look at before you animate a body or a face.
 
 - [11 Second Club](https://11secondclub.com) - Monthly competition where everyone animates the same piece of dialogue. The archive shows how many ways one line can be acted.
-- [Bodies in Motion](https://www.bodiesinmotion.photo) - Photo sequences of athletes and dancers, 3D scans and the complete Muybridge archive, for anatomy and strong poses. Paid.
+- [Bodies in Motion](https://bodiesinmotion.photo) - Photo sequences of athletes and dancers, 3D scans and the complete Muybridge archive, for anatomy and strong poses. Paid.
 - [Endless Reference](https://www.endlessreference.com) - Real people walking, throwing, fighting and dancing, filmed for animators and sorted by action. A free account plays the standard version of every clip.
 - [Living Lines Library](https://livlily.blogspot.com) - Pencil tests, model sheets and storyboards from hand-drawn films, sorted by film and by animator.
 - [Mixamo](https://www.mixamo.com) - Adobe's library of motion capture, previewed on a 3D character in the browser. Good for checking the mechanics of a walk, run or jump.
