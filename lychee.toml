@@ -1,0 +1,9 @@
+# Settings for the link checker. https://lychee.cli.rs
+# 403 and 429 count as alive: several sites here refuse every script but open in a browser.
+accept = ["200..=299", "403", "429"]
+timeout = 30
+max_retries = 2
+retry_wait_time = 5
+max_concurrency = 8
+# The "open an issue" links need a GitHub login.
+exclude = ["^https://github\\.com/idohart/awesome-motion-design-resources/issues/new"]

@@ -1,0 +1,43 @@
+name: Suggest a resource
+description: Point us to a site, newsletter or tool that belongs on the list.
+title: "Suggest: "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Name and link
+      placeholder: Name, https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Inspiration
+        - Interface Animation
+        - Movement Reference
+        - Portfolios and Showreels
+        - Newsletters
+        - MCP Servers
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it do that the entries next to it do not?
+      description: A sentence or two in your own words. If the section is full, say which entry it should replace.
+    validations:
+      required: true
+  - type: dropdown
+    id: yours
+    attributes:
+      label: Is it yours?
+      description: Your own work is welcome as long as you say so.
+      options:
+        - "No, I just use it"
+        - "Yes, I made it or work on it"
+    validations:
+      required: true

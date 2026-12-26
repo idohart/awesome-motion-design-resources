@@ -1,0 +1,39 @@
+name: Check changes
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Format, order and limits
+        run: node scripts/check-list.mjs
+
+      # Only the lines this change adds, so nobody's pull request fails over an old link.
+      - name: Collect added lines
+        if: ${{ !cancelled() }}
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          base="${BASE:-$(git rev-parse --quiet --verify HEAD^ || git hash-object -t tree /dev/null)}"
+          git diff --unified=0 "$base" HEAD -- '*.md' | grep '^+[^+]' | cut -c2- > /tmp/added.md || true
+          wc -l /tmp/added.md
+
+      - name: Open the added links
+        if: ${{ !cancelled() }}
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: --no-progress --config lychee.toml /tmp/added.md
+          fail: true
+          failIfEmpty: false

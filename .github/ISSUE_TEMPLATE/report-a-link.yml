@@ -1,0 +1,17 @@
+name: Report a bad link or a wrong detail
+description: The site is gone, has changed hands, or the description is out of date.
+title: "Fix: "
+labels: ["broken link"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
